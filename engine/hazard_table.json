@@ -1,0 +1,395 @@
+{
+ "trained_on": "data/train_synth.jsonl",
+ "min_n": 60,
+ "z": 2.33,
+ "margin": 16.0,
+ "buckets": {
+  "k0|p0|c0|cue": {
+   "n": 5,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.5206,
+   "mean_remaining": 0.392,
+   "threshold": 0.0119,
+   "commit": false
+  },
+  "k0|p0|c0|value": {
+   "n": 1905,
+   "fails": 67,
+   "rate": 0.0352,
+   "ucb": 0.0464,
+   "mean_remaining": 0.277,
+   "threshold": 0.0089,
+   "commit": false
+  },
+  "k0|p0|c1|cue": {
+   "n": 5,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.5206,
+   "mean_remaining": 0.125,
+   "threshold": 0.0044,
+   "commit": false
+  },
+  "k0|p0|c1|value": {
+   "n": 1912,
+   "fails": 16,
+   "rate": 0.0084,
+   "ucb": 0.0148,
+   "mean_remaining": 0.11,
+   "threshold": 0.0039,
+   "commit": false
+  },
+  "k0|p1|c0|cue": {
+   "n": 1,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.8445,
+   "mean_remaining": 0.5,
+   "threshold": 0.0144,
+   "commit": false
+  },
+  "k0|p1|c0|value": {
+   "n": 197,
+   "fails": 56,
+   "rate": 0.2843,
+   "ucb": 0.3641,
+   "mean_remaining": 0.414,
+   "threshold": 0.0124,
+   "commit": false
+  },
+  "k0|p1|c1|value": {
+   "n": 54,
+   "fails": 54,
+   "rate": 1.0,
+   "ucb": 1.0,
+   "mean_remaining": 0.33,
+   "threshold": 0.0103,
+   "commit": false
+  },
+  "k1|p0|c0|cue": {
+   "n": 1079,
+   "fails": 37,
+   "rate": 0.0343,
+   "ucb": 0.0497,
+   "mean_remaining": 0.257,
+   "threshold": 0.0084,
+   "commit": false
+  },
+  "k1|p0|c0|filler": {
+   "n": 279,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0191,
+   "mean_remaining": 0.098,
+   "threshold": 0.0035,
+   "commit": false
+  },
+  "k1|p0|c0|value": {
+   "n": 93,
+   "fails": 1,
+   "rate": 0.0108,
+   "ucb": 0.074,
+   "mean_remaining": 0.277,
+   "threshold": 0.0089,
+   "commit": false
+  },
+  "k1|p0|c1|cue": {
+   "n": 371,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0144,
+   "mean_remaining": 0.099,
+   "threshold": 0.0035,
+   "commit": false
+  },
+  "k1|p0|c1|filler": {
+   "n": 842,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0064,
+   "mean_remaining": 0.087,
+   "threshold": 0.0031,
+   "commit": false
+  },
+  "k1|p0|c1|value": {
+   "n": 203,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.026,
+   "mean_remaining": 0.148,
+   "threshold": 0.0051,
+   "commit": false
+  },
+  "k1|p1|c0|cue": {
+   "n": 204,
+   "fails": 29,
+   "rate": 0.1422,
+   "ucb": 0.2084,
+   "mean_remaining": 0.346,
+   "threshold": 0.0108,
+   "commit": false
+  },
+  "k1|p1|c0|filler": {
+   "n": 14,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.2794,
+   "mean_remaining": 0.0,
+   "threshold": 0.0,
+   "commit": false
+  },
+  "k1|p1|c0|value": {
+   "n": 5,
+   "fails": 1,
+   "rate": 0.2,
+   "ucb": 0.6843,
+   "mean_remaining": 0.491,
+   "threshold": 0.0142,
+   "commit": false
+  },
+  "k1|p1|c1|cue": {
+   "n": 18,
+   "fails": 18,
+   "rate": 1.0,
+   "ucb": 1.0,
+   "mean_remaining": 0.272,
+   "threshold": 0.0088,
+   "commit": false
+  },
+  "k1|p1|c1|filler": {
+   "n": 31,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.149,
+   "mean_remaining": 0.0,
+   "threshold": 0.0,
+   "commit": false
+  },
+  "k1|p1|c1|value": {
+   "n": 4,
+   "fails": 4,
+   "rate": 1.0,
+   "ucb": 1.0,
+   "mean_remaining": 0.342,
+   "threshold": 0.0106,
+   "commit": false
+  },
+  "k2|p0|c0|cue": {
+   "n": 566,
+   "fails": 17,
+   "rate": 0.03,
+   "ucb": 0.0517,
+   "mean_remaining": 0.203,
+   "threshold": 0.0068,
+   "commit": false
+  },
+  "k2|p0|c0|filler": {
+   "n": 160,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0328,
+   "mean_remaining": 0.104,
+   "threshold": 0.0037,
+   "commit": false
+  },
+  "k2|p0|c0|value": {
+   "n": 63,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0793,
+   "mean_remaining": 0.225,
+   "threshold": 0.0074,
+   "commit": false
+  },
+  "k2|p0|c1|cue": {
+   "n": 350,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0153,
+   "mean_remaining": 0.106,
+   "threshold": 0.0037,
+   "commit": false
+  },
+  "k2|p0|c1|filler": {
+   "n": 466,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0115,
+   "mean_remaining": 0.078,
+   "threshold": 0.0028,
+   "commit": false
+  },
+  "k2|p0|c1|value": {
+   "n": 340,
+   "fails": 1,
+   "rate": 0.0029,
+   "ucb": 0.0211,
+   "mean_remaining": 0.118,
+   "threshold": 0.0041,
+   "commit": false
+  },
+  "k2|p1|c0|cue": {
+   "n": 270,
+   "fails": 9,
+   "rate": 0.0333,
+   "ucb": 0.0694,
+   "mean_remaining": 0.253,
+   "threshold": 0.0082,
+   "commit": false
+  },
+  "k2|p1|c0|filler": {
+   "n": 25,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.1784,
+   "mean_remaining": 0.0,
+   "threshold": 0.0,
+   "commit": false
+  },
+  "k2|p1|c0|value": {
+   "n": 22,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.1979,
+   "mean_remaining": 0.359,
+   "threshold": 0.0111,
+   "commit": false
+  },
+  "k2|p1|c1|cue": {
+   "n": 3,
+   "fails": 3,
+   "rate": 1.0,
+   "ucb": 1.0,
+   "mean_remaining": 0.19,
+   "threshold": 0.0064,
+   "commit": false
+  },
+  "k2|p1|c1|filler": {
+   "n": 69,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0729,
+   "mean_remaining": 0.0,
+   "threshold": 0.0,
+   "commit": false
+  },
+  "k2|p1|c1|value": {
+   "n": 20,
+   "fails": 8,
+   "rate": 0.4,
+   "ucb": 0.6487,
+   "mean_remaining": 0.212,
+   "threshold": 0.0071,
+   "commit": false
+  },
+  "k3|p0|c0|cue": {
+   "n": 314,
+   "fails": 8,
+   "rate": 0.0255,
+   "ucb": 0.0556,
+   "mean_remaining": 0.153,
+   "threshold": 0.0052,
+   "commit": false
+  },
+  "k3|p0|c0|filler": {
+   "n": 257,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0207,
+   "mean_remaining": 0.023,
+   "threshold": 0.0009,
+   "commit": false
+  },
+  "k3|p0|c0|value": {
+   "n": 36,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.131,
+   "mean_remaining": 0.167,
+   "threshold": 0.0057,
+   "commit": false
+  },
+  "k3|p0|c1|cue": {
+   "n": 570,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0094,
+   "mean_remaining": 0.085,
+   "threshold": 0.003,
+   "commit": false
+  },
+  "k3|p0|c1|filler": {
+   "n": 1360,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.004,
+   "mean_remaining": 0.036,
+   "threshold": 0.0013,
+   "commit": false
+  },
+  "k3|p0|c1|value": {
+   "n": 443,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0121,
+   "mean_remaining": 0.081,
+   "threshold": 0.0029,
+   "commit": false
+  },
+  "k3|p1|c0|cue": {
+   "n": 422,
+   "fails": 6,
+   "rate": 0.0142,
+   "ucb": 0.0351,
+   "mean_remaining": 0.223,
+   "threshold": 0.0074,
+   "commit": false
+  },
+  "k3|p1|c0|filler": {
+   "n": 37,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.128,
+   "mean_remaining": 0.048,
+   "threshold": 0.0018,
+   "commit": false
+  },
+  "k3|p1|c0|value": {
+   "n": 54,
+   "fails": 2,
+   "rate": 0.037,
+   "ucb": 0.1504,
+   "mean_remaining": 0.179,
+   "threshold": 0.0061,
+   "commit": false
+  },
+  "k3|p1|c1|cue": {
+   "n": 90,
+   "fails": 2,
+   "rate": 0.0222,
+   "ucb": 0.0938,
+   "mean_remaining": 0.089,
+   "threshold": 0.0032,
+   "commit": false
+  },
+  "k3|p1|c1|filler": {
+   "n": 378,
+   "fails": 0,
+   "rate": 0.0,
+   "ucb": 0.0142,
+   "mean_remaining": 0.041,
+   "threshold": 0.0015,
+   "commit": false
+  },
+  "k3|p1|c1|value": {
+   "n": 316,
+   "fails": 20,
+   "rate": 0.0633,
+   "ucb": 0.1032,
+   "mean_remaining": 0.106,
+   "threshold": 0.0037,
+   "commit": false
+  }
+ }
+}

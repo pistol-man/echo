@@ -1,0 +1,5 @@
+# The engine itself (engine/) is standard-library only; these are for the live demo API.
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-dotenv>=1.0
+pydantic>=2.5
