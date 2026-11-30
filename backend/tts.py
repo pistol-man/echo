@@ -50,13 +50,14 @@ def _synthesize(text, lang, key):
             "Authorization": f"Bearer {key}", "Content-Type": "application/json",
             "X-Title": "Echo"})
         try:
-            with urllib.request.urlopen(req, timeout=int(os.getenv("ECHO_TTS_TIMEOUT", "12"))) as r:
+            with urllib.request.urlopen(req, timeout=int(os.getenv("ECHO_TTS_TIMEOUT", "25"))) as r:
                 data = r.read()
                 if data and not r.headers.get("Content-Type", "").startswith("application/json"):
                     return data, mime
         except urllib.error.HTTPError as e:
-            print(f"[tts] {MODEL} {fmt}: HTTP {e.code}")
+            body_err = e.read().decode(errors="replace")[:200]
+            print(f"[tts] {MODEL} {fmt}: HTTP {e.code} {body_err}")
         except Exception as e:  # network trouble must never break the shopping flow
-            print(f"[tts] {type(e).__name__}")
+            print(f"[tts] {type(e).__name__}: {e}")
             return None, None
     return None, None

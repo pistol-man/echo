@@ -37,6 +37,7 @@ const SLOTS: { key: string; label: string; cls: string }[] = [
 const slotCls = (s: string) => SLOTS.find((x) => x.key === s)?.cls ?? "bg-stone-100";
 const inr = (n: number) => "₹" + n.toLocaleString("en-IN");
 const BUY = /\b(buy|order|purchase|checkout|le lo|khareed|kharid)\b/i;
+const NEGATED = /\b(don'?t|dont|do not|not|never|mat|nahi|nahin|cancel|skip|leave|forget|stop|nope|no)\b/i;
 const YES = /\b(yes|yeah|confirm|haan|ha|ok|okay|sure|done|place)\b/i;
 const NO = /\b(no|cancel|nahi|stop)\b/i;
 
@@ -253,7 +254,7 @@ export function AnticipatoryShop() {
   useEffect(() => {
     if (mode !== "voice" || !final?.product || order) return;
     const p = final.product;
-    const t = setTimeout(() => listenCommand((txt) => { if (BUY.test(txt)) askBuy(p); }), 2500);
+    const t = setTimeout(() => listenCommand((txt) => { if (BUY.test(txt) && !NEGATED.test(txt)) askBuy(p); }), 2500);
     return () => clearTimeout(t);
   }, [final]); // eslint-disable-line react-hooks/exhaustive-deps
 

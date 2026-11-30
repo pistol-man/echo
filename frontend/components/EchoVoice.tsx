@@ -68,6 +68,7 @@ const SAMPLES = [
 const BUY = /\b(buy|order|purchase|checkout|book|le lo|lelo|khareed|kharid|get it)\b/i;
 const YES = /\b(yes|yeah|yep|confirm|haan|han|ha|ok|okay|sure|go ahead|place|do it|theek)\b/i;
 const NO = /\b(no|nope|cancel|nahi|nahin|stop|nothing|that's all|bas)\b/i;
+const NEGATED = /\b(don'?t|dont|do not|not|never|mat|nahi|nahin|cancel|skip|leave|forget|stop|nope|no)\b/i;
 const inr = (n: number) => "₹" + n.toLocaleString("en-IN");
 
 function ProductArt({ p, size = "lg" }: { p: Product; size?: "lg" | "sm" }) {
@@ -252,13 +253,18 @@ export function EchoVoice() {
 
   const handleCommand = async (text: string) => {
     const p = finalRef.current?.product;
+    const negated = NEGATED.test(text);
     if (phaseRef.current === "checkout" && p) {
+      if (NO.test(text) || negated) { setP("awaiting"); return say("Okay, I've cancelled it."); }
       if (YES.test(text) || BUY.test(text)) return placeOrder(p);
-      if (NO.test(text)) { setP("awaiting"); return say("Okay, I've cancelled it."); }
       return say("Say yes to place the order, or no to cancel.", listenCommand);
     }
-    if (p && (BUY.test(text) || YES.test(text))) return openCheckout(p);
+    if (p && negated && (BUY.test(text) || YES.test(text))) {
+      setP("idle");
+      return say("Okay, I won't order it. Tap the mic whenever you need me.");
+    }
     if (NO.test(text) && text.split(/\s+/).length <= 3) { setP("idle"); return say("Alright. Tap the mic whenever you need me."); }
+    if (p && !negated && (BUY.test(text) || YES.test(text))) return openCheckout(p);
     // anything else refines the last request: "actually in black", "size ten instead"
     const refined = [...reqWords.current, ...text.split(/\s+/).filter(Boolean)];
     newRequest(refined);

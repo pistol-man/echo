@@ -39,7 +39,7 @@ for p in (str(ROOT), str(KIT)):
     if p not in sys.path:
         sys.path.insert(0, p)
 
-load_dotenv(Path(__file__).with_name(".env"))
+load_dotenv(Path(__file__).with_name(".env"), override=True)
 
 from search import search as kit_search, load_catalogue  # noqa: E402
 from engine.agent import Agent  # noqa: E402
